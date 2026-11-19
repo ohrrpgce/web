@@ -20,7 +20,7 @@
     # These files need to exist inside the local ohrwiki_data folder
     # You may need to download the mediawiki tarball yourself.
     # the plugin and skin tarballs are small enough to included in version control
-    mediawiki_tarball: mediawiki-1.43.7.tar.gz
+    mediawiki_tarball: mediawiki-1.43.12.tar.gz
     embedvideo_git_url: https://github.com/StarCitizenWiki/mediawiki-extensions-EmbedVideo.git
     metrolook_skin: Metrolook-REL1_39-9b355b6.tar.gz
     
