@@ -16,6 +16,7 @@ date "+%Y-%m-%d %H:%M:%S"
 # The smtp_config.sh file can override these variables, and must override PASSWD
 MAILFROM=cron@rpg.hamsterrepublic.com
 MAILTO=ohrrpgce@lists.motherhamster.org
+MAILCC="Bob@HamsterRepublic.com"
 SMTP="smtps://smtp.dreamhost.com:465"
 USERNAME="cron@rpg.hamsterrepublic.com"
 PASSWD="*REDACTED*"
@@ -55,6 +56,7 @@ else
 
     echo "From: $MAILFROM" > "$SCRIPTDIR/git-mail.txt"
     echo "To: $MAILTO" >> "$SCRIPTDIR/git-mail.txt"
+    echo "Cc: $MAILCC" >> "$SCRIPTDIR/git-mail.txt"
     echo "Reply-To: $MAILTO" >> "$SCRIPTDIR/git-mail.txt"
     echo "Subject: $BRANCH r$REV:$SUBJECT" >> "$SCRIPTDIR/git-mail.txt"
     echo "" >> "$SCRIPTDIR/git-mail.txt"
